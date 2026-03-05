@@ -1,0 +1,235 @@
+header {
+  margin: 0;
+  padding: 20px 0;
+  width: 100%;
+  background-color: #153a62; 
+  color: white;
+}
+
+nav.navbar {
+  background-color: #2e56bc !important;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h5 {
+  margin-bottom: 0.5rem;
+}
+
+.bodyMargin{
+  margin-right: 8px;
+   margin-left: 8px;
+}
+
+.informacion-perfil {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.informacion-perfil h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.informacion-perfil h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+.iconos-redes a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.iconos-redes a:hover {
+  color: #dcdcdc;
+}
+
+section {
+  padding: 20px 0;
+}
+
+section h1,
+section h2 {
+  color: #243f82;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 250px;
+}
+
+#lista-especialidades {
+  max-height: 350px;
+}
+
+.list-group-item {
+  border-left: 4px solid #233460;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 0.95rem;
+}
+
+.list-group-item a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.list-group-item:hover,
+.list-group-item:hover a {
+  text-decoration: underline;
+}
+
+.list-group-item.active {
+  background-color: #213754;
+  border-left-color: #ffffff;
+  font-weight: 600;
+}
+
+.form-label {
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.form-control:focus {
+  border-color: #154ea3;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.text-danger {
+  color: #dc3545 !important;
+}
+
+.form-text {
+  font-size: 0.875rem;
+  margin-top: 4px;
+}
+
+.elemento-especialidad {
+  transition: all 0.3s;
+}
+
+#medicos {
+  padding-bottom: 5px;
+}
+
+#registro {
+  margin-top: 5px ;
+  padding-top: 5px;
+}
+
+#contacto {
+  margin-top: 50px ;
+}
+
+#contacto a {
+  transition: color 0.3s;
+}
+
+@media (max-width: 767px) {
+  .informacion-perfil h1 {
+    font-size: 1.8rem;
+  }
+
+  .informacion-perfil h3 {
+    font-size: 1rem;
+  }
+
+  .carousel-item img {
+    height: 250px;
+  }
+
+  .navbar-collapse {
+    padding-top: 15px;
+  }
+
+  section {
+    padding: 15px 0;
+  }
+
+  #lista-especialidades {
+    max-height: 200px;
+  }
+
+  .list-group-item {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+}
+
+#contacto a:hover {
+  color: #fff !important;
+}
+
+/* Descripción de especialidades */
+#descEspecialidad {
+  margin-top: 70px;
+  max-height: 250px;
+  animation: slideIn 0.3s ease-in-out;
+  overflow-y: auto;
+  background-color: #aed0f3;
+}
+
+#descEspecialidad.card-body {
+  padding: 15px;
+}
+
+#descEspecialidad h5 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #351469;
+}
+
+#descEspecialidad p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #1f1a1a;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
